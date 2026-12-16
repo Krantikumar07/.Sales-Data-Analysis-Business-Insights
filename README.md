@@ -1,74 +1,36 @@
 
 
-# 📊 Sales Data Analysis & Business Insights
+# 1. Sales Data Analysis & Business Insights (Microsoft Excel)
 
-**Excel • Pivot Tables • Data Cleaning • Business Reporting**
+> **Transforming raw transactional sales spreadsheets into interactive executive KPIs, regional performance breakdowns, and actionable business insights.**
 
-## 📌 Project Overview
+## 🖼️ Project Preview
+![Sales Data Analysis & Business Insights Preview](project-preview.png)
 
-This project focuses on analyzing multi-region sales data using Microsoft Excel to identify business trends, evaluate sales performance, and generate actionable business insights. The analysis uses Pivot Tables, dynamic lookups, and conditional formatting to support better business decisions.
+## 📌 Project Overview & Objective
+- **Problem Statement:** Raw multi-region sales records contained duplicate entries, inconsistent category labels, and scattered monthly logs without clear visibility into regional profitability or discount impact.
+- **Objective:** Clean and structure the raw sales dataset in Microsoft Excel, build dynamic Pivot Tables and formula-driven KPIs, and design an interactive dashboard to track revenue, profit margins, and regional growth.
 
-## 🖼️ Dashboard Preview
+## 🛠️ Tools & Excel Features Used
+1. **Spreadsheet Engine:** Microsoft Excel
+2. **Data Cleaning:** `TRIM`, `PROPER`, Remove Duplicates, Data Validation, Conditional Formatting
+3. **Formulas & Functions:** `SUMIFS`, `COUNTIFS`, `AVERAGEIFS`, `XLOOKUP` / `INDEX-MATCH`, `IFERROR`
+4. **Visualization & Controls:** Pivot Tables, Pivot Charts, Slicers (Region, Category, Quarter), Combo Line & Bar Charts, Data Bars
 
-![Sales Data Analysis & Business Insights](images/sales-insights-dashboard.png)
+## 🔄 Workflow & Methodology
+1. **Data Cleaning (`Raw_Data`):** Removed duplicate order records, standardized text casing across region, category, and customer columns, and validated date formats, unit prices, and cost fields.
+2. **Pivot & Formula Modeling (`Pivot_Tables`):** Built Pivot Tables summarizing monthly revenue trends, regional sales share, and product category margins alongside dynamic `SUMIFS` and `AVERAGEIFS` KPI calculations.
+3. **Dashboard Storytelling (`Dashboard`):** Created KPI cards for Total Revenue, Net Profit, Total Orders, and Average Order Value (AOV), paired with regional bar charts, monthly revenue vs. target trend lines, and a top customer summary.
 
-## 📈 Key Business Metrics
+## 💡 Key Business Insights
+1. **Regional Revenue Leader:** The **North** region generated the highest revenue share, outperforming the East territory by a significant margin.
+2. **Seasonal Demand Peak:** Monthly revenue peaked in **November**, driven by festive and year-end promotional demand.
+3. **Category Margin Mix:** **Electronics** led overall revenue volume, while **Home Appliances** and **Apparel** delivered strong gross margin percentages.
+4. **Discount Optimization:** Orders with excessive discounting showed margin compression without proportional repeat order growth.
 
-| KPI | Result |
-|---|---:|
-| Total Revenue | ₹48.6L |
-| YoY Growth | +18.4% |
-| Top Performing Region | North |
-
-## 🎯 Project Objectives
-
-- Analyze overall sales and revenue performance.
-- Identify top-performing regions and product lines.
-- Compare monthly revenue trends.
-- Evaluate discount impacts and category margins.
-- Generate actionable business recommendations.
-
-## 🛠️ Tools & Technologies
-
-- Microsoft Excel
-- Pivot Tables
-- XLOOKUP / VLOOKUP
-- Conditional Formatting
-- Data Cleaning
-- Data Analysis
-- Business Reporting
-
-## 🔍 Key Tasks Performed
-
-- Standardized raw transactional spreadsheets by removing duplicates and resolving missing regional entries.
-- Built Pivot Table summaries to compare monthly revenue trends, discount impacts, and category margins.
-- Analyzed regional and product-line performance.
-- Identified underperforming territories and potential improvement opportunities.
-- Prepared business insights to support data-driven decisions.
-
-## 💡 Business Insights
-
-- Evaluated overall revenue growth and sales performance.
-- Identified the North region as the top-performing region.
-- Compared product-line performance across multiple regions.
-- Highlighted opportunities to improve underperforming territories.
-
-## 📂 Project Files
-
+## 📁 Repository Structure
 ```text
-Sales-Data-Analysis/
-│
-├── images/
-│   └── sales-insights-dashboard.png
-│
-├── sales_insights_report.xlsx
-│
+.Sales-Data-Analysis-Business-Insights/
+├── Sales_Data_Analysis_Business_Insights.xlsx
+├── project-preview.png
 └── README.md
-```
-
-## 👨‍💻 Author
-
-**Kranti Kumar**
-
-Aspiring Data Analyst | Excel | Power BI | SQL | Python
-
