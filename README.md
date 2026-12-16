@@ -1,6 +1,6 @@
 
 
-# 1. Sales Data Analysis & Business Insights (Microsoft Excel)
+ Sales Data Analysis & Business Insights (Microsoft Excel)
 
 > **Transforming raw transactional sales spreadsheets into interactive executive KPIs, regional performance breakdowns, and actionable business insights.**
 
