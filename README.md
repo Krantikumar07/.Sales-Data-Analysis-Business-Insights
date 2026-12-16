@@ -5,7 +5,8 @@
 > **Transforming raw transactional sales spreadsheets into interactive executive KPIs, regional performance breakdowns, and actionable business insights.**
 
 ## 🖼️ Project Preview
-![Sales Data Analysis & Business Insights Preview](project-preview.png)
+![Sales Data Analysis & Business Insights Preview](project-preview.png.jpg)
+
 
 ## 📌 Project Overview & Objective
 - **Problem Statement:** Raw multi-region sales records contained duplicate entries, inconsistent category labels, and scattered monthly logs without clear visibility into regional profitability or discount impact.
