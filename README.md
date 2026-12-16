@@ -1,53 +1,74 @@
 
-# 📊 Interactive Sales Performance Dashboard
 
-### 📌 Project Overview
-This project focuses on analyzing sales performance through an interactive dashboard. It provides meaningful business insights into revenue, profit, sales trends, product performance, and regional performance using data visualization.
+# 📊 Sales Data Analysis & Business Insights
 
-## 🖼️ Project Preview
+**Excel • Pivot Tables • Data Cleaning • Business Reporting**
 
-![Interactive Sales Performance Dashboard](images/sales-dashboard.png)
+## 📌 Project Overview
+
+This project focuses on analyzing multi-region sales data using Microsoft Excel to identify business trends, evaluate sales performance, and generate actionable business insights. The analysis uses Pivot Tables, dynamic lookups, and conditional formatting to support better business decisions.
+
+## 🖼️ Dashboard Preview
+
+![Sales Data Analysis & Business Insights](images/sales-insights-dashboard.png)
+
+## 📈 Key Business Metrics
+
+| KPI | Result |
+|---|---:|
+| Total Revenue | ₹48.6L |
+| YoY Growth | +18.4% |
+| Top Performing Region | North |
 
 ## 🎯 Project Objectives
-- Analyze overall sales and profit performance.
-- Track key business KPIs.
-- Identify top-performing products and regions.
-- Understand monthly and yearly sales trends.
-- Support data-driven business decisions.
+
+- Analyze overall sales and revenue performance.
+- Identify top-performing regions and product lines.
+- Compare monthly revenue trends.
+- Evaluate discount impacts and category margins.
+- Generate actionable business recommendations.
 
 ## 🛠️ Tools & Technologies
-- Power BI
-- Power Query
-- DAX
+
+- Microsoft Excel
+- Pivot Tables
+- XLOOKUP / VLOOKUP
+- Conditional Formatting
 - Data Cleaning
-- Data Visualization
+- Data Analysis
+- Business Reporting
 
-## 📈 Key Insights
-- Total Sales and Profit Analysis
-- Monthly Sales Trends
-- Regional Performance Analysis
-- Product Category Analysis
-- KPI Performance Monitoring
+## 🔍 Key Tasks Performed
 
-## 📂 Project Structure
+- Standardized raw transactional spreadsheets by removing duplicates and resolving missing regional entries.
+- Built Pivot Table summaries to compare monthly revenue trends, discount impacts, and category margins.
+- Analyzed regional and product-line performance.
+- Identified underperforming territories and potential improvement opportunities.
+- Prepared business insights to support data-driven decisions.
+
+## 💡 Business Insights
+
+- Evaluated overall revenue growth and sales performance.
+- Identified the North region as the top-performing region.
+- Compared product-line performance across multiple regions.
+- Highlighted opportunities to improve underperforming territories.
+
+## 📂 Project Files
+
 ```text
-Interactive-Sales-Dashboard/
+Sales-Data-Analysis/
 │
 ├── images/
-│   └── sales-dashboard.png
+│   └── sales-insights-dashboard.png
 │
-├── dataset/
-│   └── sales_data.xlsx
-│
-├── dashboard/
-│   └── sales_dashboard.pbix
+├── sales_insights_report.xlsx
 │
 └── README.md
 ```
 
 ## 👨‍💻 Author
+
 **Kranti Kumar**
 
-Aspiring Data Analyst | Power BI | Excel | SQL | Python
-
+Aspiring Data Analyst | Excel | Power BI | SQL | Python
 
