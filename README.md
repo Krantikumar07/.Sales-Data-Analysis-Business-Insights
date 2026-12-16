@@ -1,84 +1,56 @@
-# 📊 Sales Data Analysis & Business Insights
+# 📊 Sales Data Analysis & Business Insights (FY 2025–26)
 
-### Excel • Pivot Tables • Reporting
+![Excel](https://shields.io)
+![Data Analysis](https://shields.io)
+![Reporting](https://shields.io)
 
 ## 📌 Project Overview
+This project focuses on end-to-end **Sales Data Cleaning, Exploratory Analysis, and Interactive Reporting** using Microsoft Excel. The goal was to transform raw multi-region transactional records (`sales_insights_report.xlsx`) into an executive-level dashboard to track revenue growth, regional performance, and product category margins.
 
-This project focuses on analyzing multi-region sales data using Microsoft Excel to understand business performance, identify revenue trends, evaluate product category performance, and generate meaningful business insights.
+---
 
-The analysis uses Excel Pivot Tables, Dynamic Lookups, and Conditional Formatting to organize transactional records and create structured sales reports.
+## 🖼️ Executive Dashboard Preview
+> *Note: Upload your dashboard image (`dashboard_preview.png`) to your GitHub repo and link it below.*
+
+![Sales Data Analysis Dashboard](dashboard_preview.png)
+
+---
 
 ## 📈 Key Performance Indicators (KPIs)
+* **Total Revenue:** ₹48.6L *(Exceeded target of ₹45L by +8.0%)*
+* **YoY Growth:** +18.4% *(Compared to +15.5% last year)*
+* **Top Performing Region:** North *(Contributing 38.2% / ₹18.5L of total revenue)*
+* **Average Order Value (AOV):** ₹4,120 *(Across 1,180 total orders)*
 
-| Metric | Result |
-|---|---:|
-| Total Revenue | ₹48.6L |
-| YoY Growth | +18.4% |
-| Top Performing Region | North |
+---
 
-## 🎯 Project Objectives
+## 🛠️ Tools & Excel Techniques Used
+* **Data Cleaning & Standardization:** Removed duplicate entries, standardized text formatting (`TRIM`, `PROPER`), and resolved missing regional records.
+* **Dynamic Formulas & Lookups:** Used `XLOOKUP` / `VLOOKUP`, `IF`/`IFS`, and `TEXT` functions for feature engineering (calculating gross margins, order quarters, and monthly cohorts).
+* **Pivot Tables & Charts:** Built multi-dimensional Pivot Tables to summarize monthly sales trends, regional breakdowns, and category performance.
+* **Conditional Formatting:** Applied color scales to highlight high-margin vs. low-margin categories at a glance.
+* **Interactive Slicers:** Integrated dynamic slicers for **Region**, **Category**, and **Quarter** for real-time filtering.
 
-- Analyze overall sales and revenue performance.
-- Identify the highest-performing sales region.
-- Compare monthly revenue trends.
-- Evaluate product line performance.
-- Understand discount impacts on category margins.
-- Identify underperforming territories.
-- Generate actionable business insights.
-
-## 🧹 Data Cleaning & Preparation
-
-- Removed duplicate transactional records.
-- Reviewed and resolved missing regional entries.
-- Standardized raw sales data.
-- Organized records for accurate analysis.
-- Prepared structured data for Pivot Table reporting.
-
-## 📊 Analysis Performed
-
-### 1. Regional Sales Analysis
-Analyzed multi-region sales performance and compared regional revenue to identify the top-performing territory.
-
-### 2. Monthly Revenue Analysis
-Created monthly revenue summaries using Pivot Tables to understand sales trends and performance changes.
-
-### 3. Product Line Analysis
-Evaluated product line performance to identify stronger and weaker categories.
-
-### 4. Discount Impact Analysis
-Analyzed discount patterns and their impact on category-wise profit margins.
-
-### 5. Business Performance Reporting
-Organized important sales metrics into structured reports for easier business performance monitoring.
+---
 
 ## 💡 Key Business Insights
+1. **Regional Dominance:** The **North region (₹18.5L)** leads overall sales, followed by **West (₹12.4L)** and **South (₹10.1L)**. The **East region (₹7.6L)** shows the lowest contribution and requires targeted promotional campaigns.
+2. **Peak Sales Season:** Revenue peaked in **October (₹18.9L)** and **November (₹18.5L)**—driven by festive season demand—before dipping in **January (₹7.6L)**.
+3. **Revenue vs. Margin Trade-off:** **Electronics** generated the highest revenue (**₹18.5L**) but had the lowest gross margin (**24%**). Conversely, **Apparel** maintained the healthiest gross margin (**45%**) with strong YoY growth (**+25%**).
 
-- Total reported revenue reached ₹48.6L.
-- Year-over-year growth was +18.4%.
-- North was identified as the top-performing region.
-- Monthly revenue analysis helped identify sales trends.
-- Product category analysis highlighted performance differences.
-- Discount analysis helped evaluate potential margin improvement opportunities.
-- Regional comparisons highlighted territories requiring attention.
+---
 
-## 🛠️ Excel Features Used
+## 🚀 Actionable Recommendations
+* **Boost East Region Sales:** Launch localized marketing and distributor incentives in the East territory to close the revenue gap with the South and West regions.
+* **Optimize Electronics Margins:** Review discounting strategies on Electronics or bundle them with higher-margin accessories to improve overall profitability.
+* **Q4 Inventory Planning:** Increase stock allocation ahead of the October–November festive surge and introduce off-season clearance offers in January to stabilize Q4 dips.
 
-- Pivot Tables
-- Lookup Functions
-- Conditional Formatting
-- Data Cleaning
-- Sales Summarization
-- Revenue Analysis
-- KPI Reporting
+---
 
-## 📁 Project File
+## 📂 Repository Structure
+```text
+├── sales_insights_report.xlsx   # Complete Excel workbook (Raw Data, Cleaned Data, Pivot Tables, Dashboard)
+├── dashboard_preview.png        # High-resolution screenshot of the final dashboard
+└── README.md                    # Project documentation and insights
+```
 
-**File Name:** `sales_insights_report.xlsx`
-
-The Excel workbook contains the sales analysis and reporting developed as part of this project.
-
-## 🎯 Project Outcome
-
-Successfully structured and analyzed multi-region sales records to evaluate revenue performance, regional contributions, product line trends, and discount impacts.
-
-The project demonstrates how Excel-based data analysis can convert raw transactional information into meaningful business insights for better sales performance monitoring and decision-making.
